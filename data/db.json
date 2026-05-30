@@ -1,0 +1,426 @@
+{
+  "company": {
+    "name": "DKS Technologies",
+    "logo": "DKS",
+    "tagline": "Building Tomorrow's Workforce",
+    "about": "DKS is a leading technology company focused on innovation and talent.",
+    "website": "https://dks.com",
+    "industry": "Technology",
+    "location": "Bangalore, India"
+  },
+  "admins": [
+    {
+      "id": "002a3d30-dfd6-488a-9a78-a70a874b03c2",
+      "name": "Admin DKS",
+      "email": "admin@dks.com",
+      "password": "$2a$10$YfYsDII35hd1JkqQ.P.bH.5f67O2jAh.2FFERvjeYUL71RkbxeCCW",
+      "role": "super_admin",
+      "createdAt": "2026-02-20T04:31:40.175Z"
+    }
+  ],
+  "jobRoles": [
+    {
+      "id": "47fcfab2-ab7c-49d6-a831-7736db16e100",
+      "skills": [
+        "javascript",
+        "react",
+        "node.js",
+        "sql",
+        "html",
+        "css"
+      ],
+      "vacancies": null,
+      "active": false,
+      "createdAt": "2026-02-20T04:31:40.176Z"
+    },
+    {
+      "id": "524a7581-2109-4341-afc7-211e0b6b59f8",
+      "skills": [
+        "python",
+        "machine learning",
+        "sql",
+        "pandas",
+        "tensorflow"
+      ],
+      "vacancies": null,
+      "active": false,
+      "createdAt": "2026-02-20T04:31:40.176Z"
+    },
+    {
+      "id": "cc77b377-9072-48ef-961c-a476fc667610",
+      "title": "DevOps Engineer",
+      "department": "Infrastructure",
+      "type": "Full-time",
+      "experience": "2-4 years",
+      "skills": [
+        "docker",
+        "kubernetes",
+        "aws",
+        "linux",
+        "ci/cd",
+        "git"
+      ],
+      "description": "Manage cloud infrastructure and deployment pipelines.",
+      "vacancies": 1,
+      "active": true,
+      "createdAt": "2026-02-20T04:31:40.176Z"
+    },
+    {
+      "id": "1f0485e9-6396-4b25-b771-85f9b38dc1f8",
+      "title": "UI/UX Designer",
+      "department": "Design",
+      "type": "Full-time",
+      "experience": "1-3 years",
+      "skills": [
+        "figma",
+        "css",
+        "html",
+        "user research",
+        "prototyping"
+      ],
+      "description": "Craft beautiful user experiences for DKS products.",
+      "vacancies": 2,
+      "active": true,
+      "createdAt": "2026-02-20T04:31:40.176Z"
+    },
+    {
+      "id": "a6aa6a0a-fa17-4270-bede-76e9367e26bb",
+      "title": "manager",
+      "department": "cs",
+      "type": "Full-time",
+      "experience": "1",
+      "skills": [
+        "css",
+        "csshtml"
+      ],
+      "description": "jhvdkkud",
+      "vacancies": 1,
+      "active": true,
+      "createdAt": "2026-05-29T15:28:40.916Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "46bd182f-aa72-46d4-85c5-4542c85e1794",
+      "name": "DEVIKIRAN Shettigaar",
+      "email": "devikirandk10@gmail.com",
+      "phone": "+918762211866",
+      "linkedin": "https://www.linkedin.com/in/devikiran-shettigaar-858ba8344?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "github": "https://github.com/devikiran2029",
+      "jobRoleId": "524a7581-2109-4341-afc7-211e0b6b59f8",
+      "jobTitle": "Data Scientist",
+      "department": "Data & AI",
+      "coverLetter": "ytdtyfyufggiugiiuuvg",
+      "resumePath": "uploads\\resumes\\ea68f23f-72c7-4a91-a25e-c7a2a9076fe2.pdf",
+      "resumeOriginalName": "DEVI_Resume_New_20250909_195306_0000.pdf",
+      "status": "selected",
+      "analysisResult": {
+        "totalScore": 77,
+        "eligibility": "Partially Eligible",
+        "eligibilityColor": "#f59e0b",
+        "eligibilityNote": "Some gaps found. May need additional screening.",
+        "roleMatch": {
+          "score": 40,
+          "matched": [
+            "python",
+            "sql"
+          ],
+          "missing": [
+            "machine learning",
+            "pandas",
+            "tensorflow"
+          ],
+          "bonus": [
+            "java",
+            "javascript",
+            "go",
+            "r",
+            "react",
+            "html",
+            "css",
+            "flask"
+          ]
+        },
+        "foundSkills": {
+          "languages": [
+            "python",
+            "java",
+            "javascript",
+            "go",
+            "r"
+          ],
+          "frontend": [
+            "react",
+            "html",
+            "css"
+          ],
+          "backend": [
+            "flask",
+            "spring"
+          ],
+          "database": [
+            "sql",
+            "mysql",
+            "mongodb"
+          ],
+          "data_ml": [],
+          "devops": [
+            "git"
+          ],
+          "soft": []
+        },
+        "allFoundSkills": [
+          "python",
+          "java",
+          "javascript",
+          "go",
+          "r",
+          "react",
+          "html",
+          "css",
+          "flask",
+          "spring",
+          "sql",
+          "mysql",
+          "mongodb",
+          "git"
+        ],
+        "skillCount": 14,
+        "experienceLevel": "Junior",
+        "education": "Master's",
+        "certs": [
+          "certification"
+        ],
+        "wordCount": 393,
+        "resumeLength": "Optimal",
+        "qualityChecks": {
+          "hasEmail": true,
+          "hasPhone": true,
+          "hasLinkedIn": false,
+          "hasGitHub": false,
+          "hasProjects": true,
+          "hasAchievements": true,
+          "hasQuantifiedImpact": true
+        },
+        "recommendations": [
+          {
+            "type": "skill_gap",
+            "text": "Missing key skills: machine learning, pandas, tensorflow",
+            "priority": "high"
+          },
+          {
+            "type": "improvement",
+            "text": "Add GitHub/LinkedIn profile links",
+            "priority": "low"
+          }
+        ],
+        "analyzedAt": "2026-02-20T05:10:43.802Z"
+      },
+      "messages": [],
+      "appliedAt": "2026-02-20T05:10:03.238Z",
+      "updatedAt": "2026-02-20T05:11:29.655Z"
+    },
+    {
+      "id": "00b8dcc2-76bb-4561-bb8f-7fa4aa2eff54",
+      "name": "DEVIKIRAN",
+      "email": "devikirandk10@gmail.com",
+      "phone": "+918762211866",
+      "linkedin": "https://www.linkedin.com/in/devikiran-shettigaar-858ba8344?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "github": "https://github.com/devikiran2029",
+      "jobRoleId": "47fcfab2-ab7c-49d6-a831-7736db16e100",
+      "jobTitle": "Full Stack Developer",
+      "department": "Engineering",
+      "coverLetter": "iuguiahilahio",
+      "resumePath": "uploads\\resumes\\b76ac41e-e044-4111-bdfd-44cf66183195.txt",
+      "resumeOriginalName": "run details.txt",
+      "status": "reviewing",
+      "analysisResult": {
+        "totalScore": 19.4,
+        "eligibility": "Not Eligible",
+        "eligibilityColor": "#ef4444",
+        "eligibilityNote": "Resume does not meet minimum requirements for this role.",
+        "roleMatch": {
+          "score": 17,
+          "matched": [
+            "react"
+          ],
+          "missing": [
+            "javascript",
+            "node.js",
+            "sql",
+            "html",
+            "css"
+          ],
+          "bonus": [
+            "r"
+          ]
+        },
+        "foundSkills": {
+          "languages": [
+            "r"
+          ],
+          "frontend": [
+            "react"
+          ],
+          "backend": [],
+          "database": [],
+          "data_ml": [],
+          "devops": [],
+          "soft": []
+        },
+        "allFoundSkills": [
+          "r",
+          "react"
+        ],
+        "skillCount": 2,
+        "experienceLevel": "Entry Level",
+        "education": "Not Specified",
+        "certs": [],
+        "wordCount": 11,
+        "resumeLength": "Too Short",
+        "qualityChecks": {
+          "hasEmail": false,
+          "hasPhone": false,
+          "hasLinkedIn": false,
+          "hasGitHub": false,
+          "hasProjects": false,
+          "hasAchievements": false,
+          "hasQuantifiedImpact": false
+        },
+        "recommendations": [
+          {
+            "type": "skill_gap",
+            "text": "Missing key skills: javascript, node.js, sql",
+            "priority": "high"
+          },
+          {
+            "type": "improvement",
+            "text": "Add quantified achievements (e.g., improved performance by 40%)",
+            "priority": "medium"
+          },
+          {
+            "type": "improvement",
+            "text": "Add GitHub/LinkedIn profile links",
+            "priority": "low"
+          },
+          {
+            "type": "format",
+            "text": "Resume is too short — aim for 400-800 words",
+            "priority": "medium"
+          },
+          {
+            "type": "improvement",
+            "text": "Add relevant certifications to boost credibility",
+            "priority": "low"
+          }
+        ],
+        "analyzedAt": "2026-05-29T15:27:07.270Z"
+      },
+      "messages": [
+        {
+          "id": "48305228-c94a-4ed4-90dc-78e85a96f41e",
+          "from": "company",
+          "fromName": "DKS HR - Admin DKS",
+          "message": "hello waitr",
+          "type": "general",
+          "sentAt": "2026-05-29T15:27:46.353Z"
+        }
+      ],
+      "appliedAt": "2026-05-29T15:25:27.582Z",
+      "updatedAt": "2026-05-29T15:29:07.280Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "78688a81-a258-4f89-bb1a-f5b8cf3628b8",
+      "target": "all",
+      "type": "new_job",
+      "title": "New Job Posted",
+      "body": "manager - cs",
+      "icon": "💼",
+      "read": false,
+      "createdAt": "2026-05-29T15:28:40.917Z"
+    },
+    {
+      "id": "3f88aa88-c419-4713-b3f4-4e8ac4d5375c",
+      "target": "user",
+      "type": "message",
+      "title": "Message from DKS HR",
+      "body": "hello waitr",
+      "applicationId": "00b8dcc2-76bb-4561-bb8f-7fa4aa2eff54",
+      "userEmail": "devikirandk10@gmail.com",
+      "icon": "💬",
+      "read": false,
+      "createdAt": "2026-05-29T15:27:46.357Z"
+    },
+    {
+      "id": "31f8a241-c5c8-4a14-aac6-dfa7997ad020",
+      "target": "company",
+      "type": "analysis_done",
+      "title": "Resume Analyzed",
+      "body": "DEVIKIRAN's resume scored 19.4/100 — Not Eligible",
+      "applicationId": "00b8dcc2-76bb-4561-bb8f-7fa4aa2eff54",
+      "icon": "🔍",
+      "read": false,
+      "createdAt": "2026-05-29T15:27:07.275Z"
+    },
+    {
+      "id": "e3096d09-4371-4015-b75e-92e8fa05a855",
+      "target": "company",
+      "type": "new_application",
+      "title": "New Application Received",
+      "body": "DEVIKIRAN applied for Full Stack Developer",
+      "applicationId": "00b8dcc2-76bb-4561-bb8f-7fa4aa2eff54",
+      "icon": "📄",
+      "read": true,
+      "createdAt": "2026-05-29T15:25:27.586Z"
+    },
+    {
+      "id": "ace82adf-9cf6-4c2c-93f4-05aae018fb9e",
+      "target": "user",
+      "type": "status_update",
+      "title": "Application Update - Data Scientist",
+      "body": "Congratulations! You are selected! 🏆",
+      "applicationId": "46bd182f-aa72-46d4-85c5-4542c85e1794",
+      "userEmail": "devikirandk10@gmail.com",
+      "icon": "✉️",
+      "read": false,
+      "createdAt": "2026-02-20T05:11:29.657Z"
+    },
+    {
+      "id": "05596077-7001-4173-b849-32bbe4c0c343",
+      "target": "user",
+      "type": "status_update",
+      "title": "Application Update - Data Scientist",
+      "body": "You have been shortlisted! 🎉",
+      "applicationId": "46bd182f-aa72-46d4-85c5-4542c85e1794",
+      "userEmail": "devikirandk10@gmail.com",
+      "icon": "✉️",
+      "read": false,
+      "createdAt": "2026-02-20T05:11:17.067Z"
+    },
+    {
+      "id": "80b1ed2f-48d5-4cd2-9c4f-e10d0ddf772f",
+      "target": "company",
+      "type": "analysis_done",
+      "title": "Resume Analyzed",
+      "body": "DEVIKIRAN Shettigaar's resume scored 77/100 — Partially Eligible",
+      "applicationId": "46bd182f-aa72-46d4-85c5-4542c85e1794",
+      "icon": "🔍",
+      "read": false,
+      "createdAt": "2026-02-20T05:10:43.804Z"
+    },
+    {
+      "id": "f7af116c-0c4b-4cc3-8362-dce68ffffeaf",
+      "target": "company",
+      "type": "new_application",
+      "title": "New Application Received",
+      "body": "DEVIKIRAN Shettigaar applied for Data Scientist",
+      "applicationId": "46bd182f-aa72-46d4-85c5-4542c85e1794",
+      "icon": "📄",
+      "read": false,
+      "createdAt": "2026-02-20T05:10:03.240Z"
+    }
+  ],
+  "messages": []
+}

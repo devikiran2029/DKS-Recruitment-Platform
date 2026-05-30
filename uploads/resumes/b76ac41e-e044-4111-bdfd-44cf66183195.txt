@@ -1,0 +1,3 @@
+npx react-native run-android --deviceId 10BF672QML002K0
+npx react-native run-android
+ npx react-native start

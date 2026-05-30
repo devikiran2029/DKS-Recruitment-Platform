@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DKS — Recruitment Intelligence Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800;900&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --gold: #c9a84c;
+    --gold-light: #f0cb6f;
+    --dark: #080810;
+    --dark-2: #0e0e1a;
+    --dark-3: #14142a;
+    --text: #e8e8f0;
+    --muted: #6b6b8a;
+  }
+  body {
+    background: var(--dark);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+  }
+  .bg-orbs {
+    position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  }
+  .orb {
+    position: absolute; border-radius: 50%; filter: blur(100px); opacity: 0.15;
+  }
+  .orb-1 { width: 600px; height: 600px; background: #c9a84c; top: -200px; left: -200px; animation: float1 12s ease-in-out infinite; }
+  .orb-2 { width: 500px; height: 500px; background: #4c5fc9; bottom: -150px; right: -150px; animation: float2 15s ease-in-out infinite; }
+  .orb-3 { width: 300px; height: 300px; background: #c94c8a; top: 50%; left: 50%; transform: translate(-50%,-50%); animation: float3 10s ease-in-out infinite; }
+  @keyframes float1 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(40px,30px)} }
+  @keyframes float2 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-30px,-40px)} }
+  @keyframes float3 { 0%,100%{transform:translate(-50%,-50%) scale(1)} 50%{transform:translate(-50%,-50%) scale(1.2)} }
+  
+  .grid-overlay {
+    position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background-image: linear-gradient(rgba(201,168,76,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .container {
+    position: relative; z-index: 1;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .logo-badge {
+    display: inline-flex; align-items: center; gap: 12px;
+    margin-bottom: 40px;
+    padding: 8px 20px;
+    border: 1px solid rgba(201,168,76,0.3);
+    border-radius: 50px;
+    background: rgba(201,168,76,0.05);
+  }
+  .logo-text {
+    font-family: 'Syne', sans-serif;
+    font-size: 20px; font-weight: 900;
+    letter-spacing: 6px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .logo-dot { width: 8px; height: 8px; background: var(--gold); border-radius: 50%; animation: pulse 2s ease-in-out infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(0.8)} }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(48px, 8vw, 96px);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -3px;
+    margin-bottom: 24px;
+  }
+  .h1-line1 { color: var(--text); }
+  .h1-line2 {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light), #e8c87a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .tagline {
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 64px;
+  }
+
+  .portal-cards {
+    display: flex; gap: 24px; justify-content: center; flex-wrap: wrap;
+  }
+
+  .portal-card {
+    position: relative;
+    width: 280px;
+    padding: 36px 28px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(20px);
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    text-decoration: none;
+    color: inherit;
+    overflow: hidden;
+  }
+  .portal-card::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, transparent, rgba(201,168,76,0.05));
+    opacity: 0; transition: opacity 0.3s;
+  }
+  .portal-card:hover { transform: translateY(-8px) scale(1.02); border-color: rgba(201,168,76,0.4); box-shadow: 0 30px 60px rgba(0,0,0,0.5), 0 0 60px rgba(201,168,76,0.1); }
+  .portal-card:hover::before { opacity: 1; }
+
+  .card-icon {
+    font-size: 48px; margin-bottom: 20px;
+    display: block;
+    filter: drop-shadow(0 0 20px rgba(201,168,76,0.3));
+  }
+  .card-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 22px; font-weight: 800;
+    margin-bottom: 10px; letter-spacing: -0.5px;
+  }
+  .card-desc {
+    font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 24px;
+  }
+  .card-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 22px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: #000; font-weight: 700; font-size: 13px;
+    border-radius: 50px; letter-spacing: 1px; text-transform: uppercase;
+    transition: all 0.3s;
+  }
+  .portal-card:hover .card-btn { gap: 14px; }
+
+  .card-tag {
+    position: absolute; top: 16px; right: 16px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px; letter-spacing: 2px;
+    padding: 4px 10px; border-radius: 50px;
+    background: rgba(201,168,76,0.15);
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+
+  .footer-note {
+    margin-top: 64px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px; color: var(--muted); letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+<div class="bg-orbs">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+<div class="grid-overlay"></div>
+
+<div class="container">
+  <div class="logo-badge">
+    <div class="logo-dot"></div>
+    <span class="logo-text">DKS</span>
+    <div class="logo-dot"></div>
+  </div>
+
+  <h1>
+    <div class="h1-line1">Recruitment</div>
+    <div class="h1-line2">Intelligence</div>
+  </h1>
+
+  <p class="tagline">AI-Powered Talent Acquisition Platform</p>
+
+  <div class="portal-cards">
+    <a href="/user" class="portal-card">
+      <div class="card-tag">Open Access</div>
+      <span class="card-icon">🎯</span>
+      <div class="card-title">Candidate Portal</div>
+      <p class="card-desc">Explore open positions, submit your resume, and track your application status in real-time.</p>
+      <span class="card-btn">Apply Now →</span>
+    </a>
+
+    <a href="/company/login" class="portal-card">
+      <div class="card-tag">Secure</div>
+      <span class="card-icon">🏢</span>
+      <div class="card-title">Company Dashboard</div>
+      <p class="card-desc">Manage applications, analyze resumes with AI, and make data-driven hiring decisions.</p>
+      <span class="card-btn">Login →</span>
+    </a>
+  </div>
+
+  <p class="footer-note">DKS RECRUITMENT INTELLIGENCE PLATFORM · v2.0 · POWERED BY AI</p>
+</div>
+</body>
+</html>
